@@ -1,0 +1,1 @@
+Copied from the private TrustSteam repository, commit 68c69239764def20a138e404a818d6600e4e90cd (2026-11-30).
